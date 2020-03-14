@@ -10,7 +10,7 @@
 3. Go to the `Remote` tab and click `Add`
 4. On the popup screen paste the `GitHub repository clone link` and click ok 
 
-### How to push to Github of the local changes 
+## How to push to Github of the local changes 
 1. Select push from top menu 
 2. Check your repository name is correct and selected 
 3. tick `Master` and `push tags` and click ok 
